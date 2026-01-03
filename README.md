@@ -2,10 +2,9 @@
 
 This is a **Vercel-deployable Next.js (App Router)** version of the AdamAngler app.
 
-- ✅ **No Base44 references** in runtime code
-- ✅ **Own backend** via Next.js API routes (`/app/api/*`)
-- ✅ **OpenAI-powered** features (chat + fish ID)
-- ✅ Pages: Home, Identify Fish, Find Spots, Bait Guide, My Catches, Fish Encyclopedia
+- **backend** via Next.js API routes (`/app/api/*`)
+- **OpenAI-powered** features (chat + fish ID)
+- Pages: Home, Identify Fish, Find Spots, Bait Guide, My Catches, Fish Encyclopedia
 
 ---
 
@@ -47,7 +46,7 @@ Build settings:
 
 ---
 
-## Backend (No Base44)
+## Backend
 
 All “backend” logic is implemented in Next API routes:
 
@@ -56,9 +55,6 @@ All “backend” logic is implemented in Next API routes:
 - `GET/POST/DELETE /api/catches` → simple catch log storage
 
 Storage is implemented in `src/lib/storage.js` using a JSON file in `/tmp`.
-
-> If you want persistent storage on Vercel, swap this for a DB (Vercel Postgres / Supabase / MongoDB).
-
 ---
 
 ## Notes
